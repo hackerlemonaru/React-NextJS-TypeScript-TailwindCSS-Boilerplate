@@ -24,3 +24,12 @@
         "next/core-web-vitals",
         "plugin:prettier/recommended"
       ],
+      "parserOptions": {
+        "project": "./tsconfig.json"
+      },
+      "rules": {
+        "prettier/prettier": [
+          "error",
+          {
+            "singleQuote": true
+          }
