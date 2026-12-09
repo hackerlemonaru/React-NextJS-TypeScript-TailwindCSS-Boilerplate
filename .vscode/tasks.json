@@ -4,3 +4,8 @@
   "version": "2.0.0",
   "tasks": [
     {
+      "label": "Project wide type checking with TypeScript",
+      "type": "npm",
+      "script": "build-types",
+      "problemMatcher": ["$tsc"],
+      "group": {
