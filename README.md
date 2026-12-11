@@ -55,3 +55,10 @@ Build your SaaS product faster with [React SaaS Boilerplate](https://nextlessjs.
 
 Find more [Nextjs Themes](https://creativedesignsguru.com/category/nextjs/).
 
+### Requirements
+
+- Node.js 14+ and npm
+
+### Getting started
+
+Run the following command on your local environment:
