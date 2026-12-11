@@ -62,3 +62,9 @@ Find more [Nextjs Themes](https://creativedesignsguru.com/category/nextjs/).
 ### Getting started
 
 Run the following command on your local environment:
+
+```
+git clone --depth=1 https://github.com/goodidea0616/React-NextJS-TypeScript-TailwindCSS-Boilerplate.git my-project-name
+cd my-project-name
+npm install
+```
