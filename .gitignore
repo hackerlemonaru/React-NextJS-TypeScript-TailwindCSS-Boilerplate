@@ -11,3 +11,14 @@
 # next.js
 /.next
 /out
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+Thumbs.db
+
+# debug
+npm-debug.log*
