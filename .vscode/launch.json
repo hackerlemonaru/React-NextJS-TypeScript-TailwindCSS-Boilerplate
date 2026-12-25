@@ -22,3 +22,10 @@
       "console": "integratedTerminal"
     }
   ],
+  "compounds": [
+    {
+      "name": "Next: Full",
+      "configurations": ["Next: Node", "Next: Chrome"]
+    }
+  ]
+}
