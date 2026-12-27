@@ -54,3 +54,13 @@ Build your SaaS product faster with [React SaaS Boilerplate](https://nextlessjs.
 | [![Green Nextjs Landing Page Template](https://creativedesignsguru.com/assets/images/themes/landing-green-modern-nextjs-theme-xs.png)](https://creativedesignsguru.com/landing-green-modern-nextjs-theme/) | [![Blue Landing Page Nextjs Theme](https://creativedesignsguru.com/assets/images/themes/landing-blue-modern-nextjs-theme-xs.png)](https://creativedesignsguru.com/landing-blue-modern-react-theme/) |
 
 Find more [Nextjs Themes](https://creativedesignsguru.com/category/nextjs/).
+
+### Requirements
+
+- Node.js 14+ and npm
+
+### Getting started
+
+Run the following command on your local environment:
+
+```
