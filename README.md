@@ -31,3 +31,14 @@ Developer experience first:
 
 Built-in feature from Next.js:
 
+- ☕ Minify HTML & CSS
+- 💨 Live reload
+- ✅ Cache busting
+
+### Philosophy
+
+- Minimal code
+- SEO-friendly
+- 🚀 Production-ready
+
+### Nextless.js SaaS Boilerplate
