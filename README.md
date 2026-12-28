@@ -103,3 +103,10 @@ You can easily configure Next js Boilerplate. Please change the following file:
 - `src/utils/AppConfig.ts`: configuration file
 - `src/templates/Main.tsx`: default theme
 
+### Deploy to production
+
+You can see the results locally in production mode with:
+
+```
+$ npm run build
+$ npm run start
