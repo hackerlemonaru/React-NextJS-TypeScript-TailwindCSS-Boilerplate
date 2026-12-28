@@ -85,3 +85,10 @@ Open http://localhost:3000 with your favorite browser to see your project.
 │   └── assets
 │       └── images           # Image used by default template
 ├── src
+│   ├── layout               # Atomic layout components
+│   ├── pages                # Next JS pages
+│   ├── styles               # PostCSS style folder with Tailwind
+│   ├── templates            # Default template
+│   └── utils                # Utility folder
+├── tailwind.config.js       # Tailwind CSS configuration
+└── tsconfig.json            # TypeScript configuration
