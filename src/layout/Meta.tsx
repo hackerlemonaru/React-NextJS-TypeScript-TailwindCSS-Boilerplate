@@ -44,3 +44,12 @@ const Meta = (props: IMetaProps) => {
         <link
           rel="icon"
           href={`${router.basePath}/favicon.ico`}
+          key="favicon"
+        />
+      </Head>
+      <NextSeo
+        title={props.title}
+        description={props.description}
+        canonical={props.canonical}
+        openGraph={{
+          title: props.title,
