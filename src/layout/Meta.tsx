@@ -26,3 +26,10 @@ const Meta = (props: IMetaProps) => {
           rel="apple-touch-icon"
           href={`${router.basePath}/apple-touch-icon.png`}
           key="apple"
+        />
+        <link
+          rel="icon"
+          type="image/png"
+          sizes="32x32"
+          href={`${router.basePath}/favicon-32x32.png`}
+          key="icon32"
